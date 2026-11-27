@@ -1,8 +1,8 @@
 # Deploy Open Doors
 
-Production preview: https://open-doors-karan.vercel.app
+Production demo: https://open-doors-karan.vercel.app
 
-The Vercel project and sensitive SESSION_SECRET are configured. MongoDB was deferred at the owner’s request. Add MONGODB_URI and redeploy to activate the persistence features. Until then, the site is explicitly read-only.
+MongoDB Atlas and the sensitive production MONGODB_URI and SESSION_SECRET variables are configured. The deployment is database-backed and no longer read-only. Production REST API verification passed on 27 November 2026: database health, profile persistence, saved events, reservations, cancellation, duplicate protection, organiser create/edit/update and visitor-session isolation. Browser visual review remains separate and was not performed in this verification.
 
 ## MongoDB Atlas
 

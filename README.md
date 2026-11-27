@@ -12,9 +12,9 @@ The current landing page follows the supplied video reference: a centered headli
 
 ## Try it
 
-**Live preview: https://open-doors-karan.vercel.app**
+**Live demo: https://open-doors-karan.vercel.app**
 
-MongoDB setup is intentionally deferred. The deployed site currently provides a clearly labelled read-only design preview: browsing, access matching, venue guides and comparisons work. Reservations and organiser writes stay disabled until `MONGODB_URI` is configured. The full persistence workflow has been verified locally with real MongoDB.
+MongoDB Atlas is connected in production. Access preferences, saved events, reservations, cancellations, event creation/editing and organiser updates persist in MongoDB. These workflows and visitor-session isolation were verified against the deployed REST API on 27 November 2026.
 
 No account is required for the demo. Every visitor receives a separate, signed session and a personal MongoDB-backed workspace. You can explore both attendee and organiser tools without affecting another visitor.
 
